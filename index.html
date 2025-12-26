@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="weather-header d-flex align-items-center justify-content-between px-4 py-3 mb-4">
+        <div class="d-flex align-items-center flex-grow-1 me-3">
+            <input type="text" id="searchCity" class="form-control me-2" placeholder="Search city">
+            <button id="searchBtn" class="btn btn-dark"> <i class="bi bi-search"></i> Search</button>
+        </div>
+        <div class="d-flex align-items-center">
+            <button class="btn btn-outline-secondary btn-sm me-2" id="toggleMetric"><i class="bi bi-thermometer-half"></i> Metric: °C, m/s</button>
+            <button class="btn btn-outline-secondary btn-sm" id="toggleImperial"><i class="bi bi-thermometer-snow"></i> Imperial: °F, mph</button>
+        </div>
+    </header>
+    <div class="container pb-4">
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div id="currentDateTime" class="text-muted mb-1"></div>
+                        <h2 id="cityName">City, Country</h2>
+                        <div class="d-flex align-items-center mb-2">
+                            <img id="weatherIcon" src="" alt="Weather Icon" style="width:48px;height:48px;">
+                            <span class="display-4 ms-2" id="currentTemp">--°C</span>
+                        </div>
+                        <div id="weatherDesc" class="mb-2">Description</div>
+                        <div class="row mb-2">
+                            <div class="col-6">
+                                <span id="wind"><i class="bi bi-wind"></i> </span><br>
+                                <span id="pressure"><i class="bi bi-speedometer2"></i> </span>
+                            </div>
+                            <div class="col-6">
+                                <span id="humidity"><i class="bi bi-droplet"></i> </span><br>
+                                <span id="dewPoint"><i class="bi bi-thermometer"></i> </span>
+                            </div>
+                        </div>
+                        <div id="visibility"><i class="bi bi-eye"></i> </div>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5>Hourly forecast</h5>
+                        <canvas id="hourlyForecastChart" height="120"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5>8-day forecast</h5>
+                        <div id="dailyForecast"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

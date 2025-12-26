@@ -1,0 +1,121 @@
+body {
+    background: linear-gradient(135deg, #f7fafc 0%, #e3e9f3 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+}
+.weather-header {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    margin: 0 auto 2rem auto;
+    max-width: 1200px;
+}
+
+.card {
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border: none;
+    background: #fff;
+}
+#currentTemp {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #222;
+}
+#weatherIcon {
+    vertical-align: middle;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.08));
+}
+#hourlyForecastChart {
+    width: 100% !important;
+    max-width: 100%;
+    margin-top: 10px;
+}
+#dailyForecast > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+#dailyForecast > div:last-child {
+    border-bottom: none;
+}
+
+/* Card and forecast improvements */
+.card {
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border: none;
+    background: #fff;
+}
+
+#currentTemp {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #222;
+}
+
+#weatherIcon {
+    vertical-align: middle;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.08));
+}
+
+#dailyForecast > div {
+    font-size: 1.1rem;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+#dailyForecast > div:last-child {
+    border-bottom: none;
+}
+
+#currentDateTime {
+    color: #888;
+    font-size: 1rem;
+}
+
+#weatherDesc {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.display-4 {
+    font-size: 2.8rem;
+}
+
+/* Input and button enhancements */
+.weather-header .form-control {
+    border-radius: 8px;
+    border: 1.5px solid #e0e6ef;
+    font-size: 1.1rem;
+    box-shadow: none;
+    transition: border 0.2s;
+     height: 48px;
+     width: 400px;
+}
+.weather-header .form-control:focus {
+    border-color: #b3c6e0;
+    box-shadow: 0 0 0 2px #e3e9f3;
+}
+.weather-header .btn-dark {
+    border-radius: 8px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+     height: 48px;
+     padding: 0 24px;
+     font-size: 1.1rem;
+}
+.weather-header .btn-outline-secondary {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+@media (max-width: 900px) {
+    .weather-header {
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 1rem;
+    }
+}
